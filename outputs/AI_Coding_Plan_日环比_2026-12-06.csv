@@ -1,0 +1,14 @@
+﻿变动类型,平台,套餐,字段,上期,本期
+新增档位,MiniMax Token Plan,M Plan Scale,—,（无）,本期新收录
+新增档位,Ollama Cloud,Team,—,（无）,本期新收录
+价格变动,讯飞星辰 Coding Plan,速通版,年付折算(¥/月) · 年付,699,999（+42.9%）
+价格变动,讯飞星辰 Coding Plan,速通版,月费(¥) · 价格,699,999（+42.9%）
+价格变动,阿里云百炼 Token Plan（团队版）,Essential,年付折算(¥/月) · 年付,79,71.7（-9.2%）
+价格变动,阿里云百炼 Token Plan（团队版）,Lite,年付折算(¥/月) · 年付,39,35（-10.3%）
+字段变动,讯飞星辰,Token Plan 团队版 尊享成员,平台状态 · 状态,在售,restricted
+字段变动,讯飞星辰,Token Plan 团队版 标准成员,平台状态 · 状态,在售,restricted
+字段变动,讯飞星辰,Token Plan 团队版 高级成员,平台状态 · 状态,在售,restricted
+字段变动,讯飞星辰,无忧版,平台状态 · 状态,在售,restricted
+字段变动,讯飞星辰 Coding Plan,专业版,平台状态 · 状态,在售,restricted
+字段变动,讯飞星辰 Coding Plan,速通版,平台状态 · 状态,在售,restricted
+字段变动,讯飞星辰 Coding Plan,高效版,平台状态 · 状态,在售,restricted
