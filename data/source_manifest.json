@@ -4,8 +4,8 @@
   "upstream_date": "2026-12-13",
   "upstream_commit_date": "2026-12-12",
   "upstream_config_date": "2026-12-13",
-  "fetched_at": "2026-12-13T15:13:21+08:00",
-  "last_result": "updated",
+  "fetched_at": "2026-12-14T18:08:25+08:00",
+  "last_result": "unchanged",
   "changed_files": [
     "plans.json",
     "models.json",
@@ -576,6 +576,12 @@
       "at": "2026-12-13T15:13:21+08:00",
       "upstream_date": "2026-12-13",
       "changed": 4
+    },
+    {
+      "date": "2026-12-14",
+      "result": "unchanged",
+      "at": "2026-12-14T18:08:25+08:00",
+      "upstream_date": "2026-12-13"
     }
   ]
 }
