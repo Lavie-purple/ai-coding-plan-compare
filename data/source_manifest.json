@@ -1,41 +1,36 @@
 {
   "upstream_repo": "wmpeng/codingplan",
   "upstream_branch": "main",
-  "upstream_date": "2026-12-13",
-  "upstream_commit_date": "2026-12-14",
-  "upstream_config_date": "2026-12-13",
-  "fetched_at": "2026-12-16T12:25:04+08:00",
-  "last_result": "unchanged",
+  "upstream_date": "2026-12-15",
+  "upstream_commit_date": "2026-12-16",
+  "upstream_config_date": "2026-12-15",
+  "fetched_at": "2026-12-17T17:49:06+08:00",
+  "last_result": "updated",
   "changed_files": [
     "plans.json",
-    "config.json"
+    "models.json",
+    "config.json",
+    "platforms.json"
   ],
   "files": {
     "plans.json": {
-      "sha256": "5bb38c4a545fc04075adb1eb7d22de03e5413e0987383c7b0e86b59e1b47c9a2",
-      "bytes": 3081473
+      "sha256": "b8efd065e646c8a1f482f1cac04668eac7cfaf780d21ecd4e56ec913a6fa8a43",
+      "bytes": 3097736
     },
     "models.json": {
-      "sha256": "0d673915fc694e4eda236537803168adc765005b1129d33c38e556f279b30a8c",
-      "bytes": 248118
+      "sha256": "5bc81e75a3a1f02aa8817ba1ef492ad27378657656e44abcebcbf07f88fc21ff",
+      "bytes": 252720
     },
     "config.json": {
-      "sha256": "88d7663163c790e310e9f4ecea3a5f7b170e6c97141d50145ee5877271312a6c",
-      "bytes": 35135
+      "sha256": "43676748f4cd3dcd6280e98e2ba941d5dc2fcd7830e6fc571d91743cbaa60ae5",
+      "bytes": 35930
     },
     "platforms.json": {
-      "sha256": "06e1e09acd879940488920a11d11d1b44655577dcc55534cb8f3213ca1066b8e",
-      "bytes": 52052
+      "sha256": "c594788423f59438a8a12a9f4aa887c09843bbb8e4607338bb4b8c9c2d24e736",
+      "bytes": 52188
     }
   },
   "runs": [
-    {
-      "date": "2026-09-15",
-      "result": "unchanged",
-      "at": "2026-09-15T12:40:10+08:00",
-      "upstream_date": "2026-09-11",
-      "changed": 5
-    },
     {
       "date": "2026-09-16",
       "result": "unchanged",
@@ -593,6 +588,13 @@
       "result": "unchanged",
       "at": "2026-12-16T12:25:04+08:00",
       "upstream_date": "2026-12-13"
+    },
+    {
+      "date": "2026-12-17",
+      "result": "updated",
+      "at": "2026-12-17T17:49:06+08:00",
+      "upstream_date": "2026-12-15",
+      "changed": 4
     }
   ]
 }
