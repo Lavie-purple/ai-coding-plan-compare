@@ -502,28 +502,6 @@
           "note": "抵扣单价：输入 0.48 AFP/K Token、缓存读取 0.48 AFP/K Token、输出 0.48 AFP/K Token；套餐共享额度：5小时 10K AFP、每周 35K AFP、每月 100K AFP；长期六折，每万 Token 4.8 AFP；优惠结束时间未公布，基础系数为 8。 输入、缓存和输出按相同AFP系数抵扣"
         },
         {
-          "slug": "volcengine-agent-medium--kimi-k3",
-          "modelSlug": "kimi-k3",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": 10.0,
-            "weeklyTokenInM": 35.0,
-            "monthlyTokenInM": 100.0,
-            "unitPriceCnyPerM": 2.0
-          },
-          "pricing": {
-            "currency": null,
-            "inputPerM": 1000.0,
-            "cachePerM": 1000.0,
-            "outputPerM": 1000.0,
-            "unit": "AFP"
-          },
-          "note": "抵扣单价：输入 1 AFP/K Token、缓存读取 1 AFP/K Token、输出 1 AFP/K Token；套餐共享额度：5小时 10K AFP、每周 35K AFP、每月 100K AFP；五折活动已结束；输入及输出各按每万 Token 10 AFP 抵扣，缓存按普通输入扣减；仅此前使用过该模型的订户可用；原定2026年11月25日14:00（北京时间）停服，当前支持表仍列为即将下线，实际停服情况未确认。常规每万输入或输出 Token 10 AFP"
-        },
-        {
           "slug": "volcengine-agent-medium--glm-5-3",
           "modelSlug": "glm-5-3",
           "timeTier": null,
@@ -881,28 +859,6 @@
             "unit": "AFP"
           },
           "note": "抵扣单价：输入 0.48 AFP/K Token、缓存读取 0.48 AFP/K Token、输出 0.48 AFP/K Token；套餐共享额度：5小时 25K AFP、每周 87.5K AFP、每月 250K AFP；长期六折，每万 Token 4.8 AFP；优惠结束时间未公布，基础系数为 8。 输入、缓存和输出按相同AFP系数抵扣"
-        },
-        {
-          "slug": "volcengine-agent-large--kimi-k3",
-          "modelSlug": "kimi-k3",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": 25.0,
-            "weeklyTokenInM": 87.5,
-            "monthlyTokenInM": 250.0,
-            "unitPriceCnyPerM": 2.0
-          },
-          "pricing": {
-            "currency": null,
-            "inputPerM": 1000.0,
-            "cachePerM": 1000.0,
-            "outputPerM": 1000.0,
-            "unit": "AFP"
-          },
-          "note": "抵扣单价：输入 1 AFP/K Token、缓存读取 1 AFP/K Token、输出 1 AFP/K Token；套餐共享额度：5小时 25K AFP、每周 87.5K AFP、每月 250K AFP；五折活动已结束；输入及输出各按每万 Token 10 AFP 抵扣，缓存按普通输入扣减；仅此前使用过该模型的订户可用；原定2026年11月25日14:00（北京时间）停服，当前支持表仍列为即将下线，实际停服情况未确认。常规每万输入或输出 Token 10 AFP"
         },
         {
           "slug": "volcengine-agent-large--glm-5-3",
@@ -1264,28 +1220,6 @@
           "note": "抵扣单价：输入 0.48 AFP/K Token、缓存读取 0.48 AFP/K Token、输出 0.48 AFP/K Token；套餐共享额度：5小时 50K AFP、每周 175K AFP、每月 500K AFP；长期六折，每万 Token 4.8 AFP；优惠结束时间未公布，基础系数为 8。 输入、缓存和输出按相同AFP系数抵扣"
         },
         {
-          "slug": "volcengine-agent-max--kimi-k3",
-          "modelSlug": "kimi-k3",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": 50.0,
-            "weeklyTokenInM": 175.0,
-            "monthlyTokenInM": 500.0,
-            "unitPriceCnyPerM": 2.0
-          },
-          "pricing": {
-            "currency": null,
-            "inputPerM": 1000.0,
-            "cachePerM": 1000.0,
-            "outputPerM": 1000.0,
-            "unit": "AFP"
-          },
-          "note": "抵扣单价：输入 1 AFP/K Token、缓存读取 1 AFP/K Token、输出 1 AFP/K Token；套餐共享额度：5小时 50K AFP、每周 175K AFP、每月 500K AFP；五折活动已结束；输入及输出各按每万 Token 10 AFP 抵扣，缓存按普通输入扣减；仅此前使用过该模型的订户可用；原定2026年11月25日14:00（北京时间）停服，当前支持表仍列为即将下线，实际停服情况未确认。常规每万输入或输出 Token 10 AFP"
-        },
-        {
           "slug": "volcengine-agent-max--glm-5-3",
           "modelSlug": "glm-5-3",
           "timeTier": null,
@@ -1497,7 +1431,7 @@
       "quarterlyPrice": 120,
       "yearlyPrice": 480,
       "benefits": [],
-      "note": "• 受邀首订9.5折原活动期为2026-05-19至11-19，目前是否继续未明确，以结算为准。\n• Token用量为实测参考，非官方固定配额。",
+      "note": "• 活动页仍展示受邀首订 9.5 折，规则文档原写截至 2026-11-19、新截止时间未公布，实际优惠以结算页为准。\n• Token用量为实测参考，非官方固定配额。",
       "planStatus": "open",
       "featured": true,
       "planModels": [
@@ -1723,7 +1657,7 @@
       "quarterlyPrice": 600,
       "yearlyPrice": 2400,
       "benefits": [],
-      "note": "• 受邀首订9.5折原活动期为2026-05-19至11-19，目前是否继续未明确，以结算为准。\n• Token用量按Lite实测结果的5倍换算。",
+      "note": "• 活动页仍展示受邀首订 9.5 折，规则文档原写截至 2026-11-19、新截止时间未公布，实际优惠以结算页为准。\n• Token用量按Lite实测结果的5倍换算。",
       "planStatus": "open",
       "featured": true,
       "planModels": [
@@ -4259,15 +4193,15 @@
           "serviceTier": null,
           "method": "calculated",
           "usage": {
-            "fiveHourTokenInM": 19.014419267944852,
-            "weeklyTokenInM": 47.53604816986213,
-            "monthlyTokenInM": 95.07209633972425,
-            "unitPriceCnyPerM": 0.7152466666666669
+            "fiveHourTokenInM": 76.05767707177941,
+            "weeklyTokenInM": 190.1441926794485,
+            "monthlyTokenInM": 380.288385358897,
+            "unitPriceCnyPerM": 0.17881166666666673
           },
           "quota": {
-            "fiveHours": 3.0,
-            "weekly": 7.5,
-            "monthly": 15,
+            "fiveHours": 12.0,
+            "weekly": 30.0,
+            "monthly": 60,
             "unit": "$"
           },
           "pricing": {
@@ -4279,7 +4213,7 @@
             "cacheCnyPerM": 0.68,
             "outputCnyPerM": 18.36
           },
-          "note": "抵扣单价：输入 $1/M Token、缓存读取 $0.1/M Token、输出 $2.70/M Token；该模型适用额度：5小时 $3、每周 $7.5、每月 $15；是否共享及能否叠加以套餐说明为准；平台当前列Step 5；按输入、缓存和输出Token计费，五小时/周额度分别为该模型月额度的20%/50%"
+          "note": "抵扣单价：输入 $1/M Token、缓存读取 $0.1/M Token、输出 $2.70/M Token；该模型适用额度：5小时 $12、每周 $30、每月 $60；是否共享及能否叠加以套餐说明为准；限时提高额度，结束时间未公布。五小时和每周分别可用该模型月额度的 20% 和 50%"
         },
         {
           "slug": "opencode-go--mimo-v2-6-flash",
@@ -5059,15 +4993,15 @@
           "serviceTier": null,
           "method": "calculated",
           "usage": {
-            "fiveHourTokenInM": 12.293822354266975,
-            "weeklyTokenInM": 30.734555885667437,
-            "monthlyTokenInM": 61.46911177133487,
-            "unitPriceCnyPerM": 1.106246666666667
+            "fiveHourTokenInM": 6.146911177133488,
+            "weeklyTokenInM": 15.367277942833718,
+            "monthlyTokenInM": 30.734555885667437,
+            "unitPriceCnyPerM": 2.212493333333334
           },
           "quota": {
-            "fiveHours": 6.0,
-            "weekly": 15.0,
-            "monthly": 30,
+            "fiveHours": 3.0,
+            "weekly": 7.5,
+            "monthly": 15,
             "unit": "$"
           },
           "pricing": {
@@ -5079,7 +5013,7 @@
             "cacheCnyPerM": 1.36,
             "outputCnyPerM": 136.0
           },
-          "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $6、每周 $15、每月 $30；是否共享及能否叠加以套餐说明为准；标准档；不用于训练，最多保留55天；不用于训练，数据最多保留55天。五小时/周分别为本模型月额度的20%/50%"
+          "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $3、每周 $7.5、每月 $15；是否共享及能否叠加以套餐说明为准；标准档；不用于训练，最多保留55天；不用于训练，数据最多保留55天。五小时/周分别为本模型月额度的20%/50%"
         },
         {
           "slug": "opencode-go--minimax-m3-1-flash",
@@ -5351,6 +5285,66 @@
             "outputCnyPerM": 0.0
           },
           "note": "抵扣单价：输入 $0/M Token、缓存读取 $0/M Token、输出 $0/M Token；该模型适用额度：5小时 不限量、每周 未知、每月 不限量；是否共享及能否叠加以套餐说明为准；限时免费；提示词和回复不用于训练，但请求会留存并可能由服务商审查以检测滥用。结束日期未公布。 API模型ID为subq-savant-1.4-free；官方五小时和月限额为不限量，未单列周限额"
+        },
+        {
+          "slug": "opencode-go--deepseek-v4-1-flash--gu--fast",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "谷",
+          "contextTier": null,
+          "serviceTier": "Fast",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 150.3957287613031,
+            "weeklyTokenInM": 375.98932190325775,
+            "monthlyTokenInM": 751.9786438065155,
+            "unitPriceCnyPerM": 0.09042810000000005
+          },
+          "quota": {
+            "fiveHours": 4.0,
+            "weekly": 10.0,
+            "monthly": 20,
+            "unit": "$"
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 0.3,
+            "cachePerM": 0.006,
+            "outputPerM": 1.2,
+            "inputCnyPerM": 2.04,
+            "cacheCnyPerM": 0.0408,
+            "outputCnyPerM": 8.16
+          },
+          "note": "抵扣单价：输入 $0.3/M Token、缓存读取 $0.006/M Token、输出 $1.20/M Token；该模型适用额度：5小时 $4、每周 $10、每月 $20；是否共享及能否叠加以套餐说明为准；高速档 deepseek-v4.1-flash-fast，按同一时段标准档的两倍费率抵扣。高峰为北京时间周一至周五 09:00–12:00、14:00–18:00；其余为空闲"
+        },
+        {
+          "slug": "opencode-go--deepseek-v4-1-flash--feng--fast",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "峰",
+          "contextTier": null,
+          "serviceTier": "Fast",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 75.19786438065155,
+            "weeklyTokenInM": 187.99466095162887,
+            "monthlyTokenInM": 375.98932190325775,
+            "unitPriceCnyPerM": 0.1808562000000001
+          },
+          "quota": {
+            "fiveHours": 4.0,
+            "weekly": 10.0,
+            "monthly": 20,
+            "unit": "$"
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 0.6,
+            "cachePerM": 0.012,
+            "outputPerM": 2.4,
+            "inputCnyPerM": 4.08,
+            "cacheCnyPerM": 0.0816,
+            "outputCnyPerM": 16.32
+          },
+          "note": "抵扣单价：输入 $0.6/M Token、缓存读取 $0.012/M Token、输出 $2.40/M Token；该模型适用额度：5小时 $4、每周 $10、每月 $20；是否共享及能否叠加以套餐说明为准；高速档 deepseek-v4.1-flash-fast，按同一时段标准档的两倍费率抵扣。高峰为北京时间周一至周五 09:00–12:00、14:00–18:00；其余为空闲"
         }
       ]
     },
@@ -5503,15 +5497,15 @@
           "serviceTier": null,
           "method": "calculated",
           "usage": {
-            "fiveHourTokenInM": 76.05767707177941,
-            "weeklyTokenInM": 190.1441926794485,
-            "monthlyTokenInM": 380.288385358897,
-            "unitPriceCnyPerM": 0.7152466666666669
+            "fiveHourTokenInM": 228.17303121533823,
+            "weeklyTokenInM": 570.4325780383456,
+            "monthlyTokenInM": 1140.8651560766912,
+            "unitPriceCnyPerM": 0.2384155555555556
           },
           "quota": {
-            "fiveHours": 12.0,
-            "weekly": 30.0,
-            "monthly": 60,
+            "fiveHours": 36.0,
+            "weekly": 90.0,
+            "monthly": 180,
             "unit": "$"
           },
           "pricing": {
@@ -5523,7 +5517,7 @@
             "cacheCnyPerM": 0.68,
             "outputCnyPerM": 18.36
           },
-          "note": "抵扣单价：输入 $1/M Token、缓存读取 $0.1/M Token、输出 $2.70/M Token；该模型适用额度：5小时 $12、每周 $30、每月 $60；是否共享及能否叠加以套餐说明为准；平台当前列Step 5；按输入、缓存和输出Token计费，五小时/周额度分别为该模型月额度的20%/50%"
+          "note": "抵扣单价：输入 $1/M Token、缓存读取 $0.1/M Token、输出 $2.70/M Token；该模型适用额度：5小时 $36、每周 $90、每月 $180；是否共享及能否叠加以套餐说明为准；限时提高额度，结束时间未公布。五小时和每周分别可用该模型月额度的 20% 和 50%"
         },
         {
           "slug": "opencode-go-plus--mimo-v2-6-flash",
@@ -6303,15 +6297,15 @@
           "serviceTier": null,
           "method": "calculated",
           "usage": {
-            "fiveHourTokenInM": 49.1752894170679,
-            "weeklyTokenInM": 122.93822354266975,
-            "monthlyTokenInM": 245.8764470853395,
-            "unitPriceCnyPerM": 1.106246666666667
+            "fiveHourTokenInM": 24.58764470853395,
+            "weeklyTokenInM": 61.46911177133487,
+            "monthlyTokenInM": 122.93822354266975,
+            "unitPriceCnyPerM": 2.212493333333334
           },
           "quota": {
-            "fiveHours": 24.0,
-            "weekly": 60.0,
-            "monthly": 120,
+            "fiveHours": 12.0,
+            "weekly": 30.0,
+            "monthly": 60,
             "unit": "$"
           },
           "pricing": {
@@ -6323,7 +6317,7 @@
             "cacheCnyPerM": 1.36,
             "outputCnyPerM": 136.0
           },
-          "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $24、每周 $60、每月 $120；是否共享及能否叠加以套餐说明为准；标准档；不用于训练，最多保留55天；不用于训练，数据最多保留55天。五小时/周分别为本模型月额度的20%/50%"
+          "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $12、每周 $30、每月 $60；是否共享及能否叠加以套餐说明为准；标准档；不用于训练，最多保留55天；不用于训练，数据最多保留55天。五小时/周分别为本模型月额度的20%/50%"
         },
         {
           "slug": "opencode-go-plus--minimax-m3-1-flash",
@@ -6595,6 +6589,66 @@
             "outputCnyPerM": 0.0
           },
           "note": "抵扣单价：输入 $0/M Token、缓存读取 $0/M Token、输出 $0/M Token；该模型适用额度：5小时 不限量、每周 未知、每月 不限量；是否共享及能否叠加以套餐说明为准；限时免费；提示词和回复不用于训练，但请求会留存并可能由服务商审查以检测滥用。结束日期未公布。 API模型ID为subq-savant-1.4-free；官方五小时和月限额为不限量，未单列周限额"
+        },
+        {
+          "slug": "opencode-go-plus--deepseek-v4-1-flash--time-offpeak--fast",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "谷",
+          "contextTier": null,
+          "serviceTier": "Fast",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 601.5829150452124,
+            "weeklyTokenInM": 1503.957287613031,
+            "monthlyTokenInM": 3007.914575226062,
+            "unitPriceCnyPerM": 0.09042810000000005
+          },
+          "quota": {
+            "fiveHours": 16.0,
+            "weekly": 40.0,
+            "monthly": 80,
+            "unit": "$"
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 0.3,
+            "cachePerM": 0.006,
+            "outputPerM": 1.2,
+            "inputCnyPerM": 2.04,
+            "cacheCnyPerM": 0.0408,
+            "outputCnyPerM": 8.16
+          },
+          "note": "抵扣单价：输入 $0.3/M Token、缓存读取 $0.006/M Token、输出 $1.20/M Token；该模型适用额度：5小时 $16、每周 $40、每月 $80；是否共享及能否叠加以套餐说明为准；高速档 deepseek-v4.1-flash-fast，按同一时段标准档的两倍费率抵扣。高峰为北京时间周一至周五 09:00–12:00、14:00–18:00；其余为空闲"
+        },
+        {
+          "slug": "opencode-go-plus--deepseek-v4-1-flash--time-peak--fast",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "峰",
+          "contextTier": null,
+          "serviceTier": "Fast",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 300.7914575226062,
+            "weeklyTokenInM": 751.9786438065155,
+            "monthlyTokenInM": 1503.957287613031,
+            "unitPriceCnyPerM": 0.1808562000000001
+          },
+          "quota": {
+            "fiveHours": 16.0,
+            "weekly": 40.0,
+            "monthly": 80,
+            "unit": "$"
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 0.6,
+            "cachePerM": 0.012,
+            "outputPerM": 2.4,
+            "inputCnyPerM": 4.08,
+            "cacheCnyPerM": 0.0816,
+            "outputCnyPerM": 16.32
+          },
+          "note": "抵扣单价：输入 $0.6/M Token、缓存读取 $0.012/M Token、输出 $2.40/M Token；该模型适用额度：5小时 $16、每周 $40、每月 $80；是否共享及能否叠加以套餐说明为准；高速档 deepseek-v4.1-flash-fast，按同一时段标准档的两倍费率抵扣。高峰为北京时间周一至周五 09:00–12:00、14:00–18:00；其余为空闲"
         }
       ]
     },
@@ -6749,15 +6803,15 @@
           "serviceTier": null,
           "method": "calculated",
           "usage": {
-            "fiveHourTokenInM": 25.35255902392647,
-            "weeklyTokenInM": 63.38139755981617,
-            "monthlyTokenInM": 126.76279511963234,
-            "unitPriceCnyPerM": 1.0728700000000004
+            "fiveHourTokenInM": 82.39581682776102,
+            "weeklyTokenInM": 205.98954206940257,
+            "monthlyTokenInM": 411.97908413880515,
+            "unitPriceCnyPerM": 0.3301138461538462
           },
           "quota": {
-            "fiveHours": 4.0,
-            "weekly": 10.0,
-            "monthly": 20,
+            "fiveHours": 13.0,
+            "weekly": 32.5,
+            "monthly": 65,
             "unit": "$"
           },
           "pricing": {
@@ -6769,7 +6823,7 @@
             "cacheCnyPerM": 0.68,
             "outputCnyPerM": 18.36
           },
-          "note": "抵扣单价：输入 $1/M Token、缓存读取 $0.1/M Token、输出 $2.70/M Token；该模型适用额度：5小时 $4、每周 $10、每月 $20；是否共享及能否叠加以套餐说明为准；平台当前列Step 5；按输入、缓存和输出Token计费，五小时/周额度分别为该模型月额度的20%/50%"
+          "note": "抵扣单价：输入 $1/M Token、缓存读取 $0.1/M Token、输出 $2.70/M Token；该模型适用额度：5小时 $13、每周 $32.5、每月 $65；是否共享及能否叠加以套餐说明为准；限时提高额度，结束时间未公布。五小时和每周分别可用该模型月额度的 20% 和 50%"
         },
         {
           "slug": "opencode-go-teams--mimo-v2-6-flash",
@@ -7549,15 +7603,15 @@
           "serviceTier": null,
           "method": "calculated",
           "usage": {
-            "fiveHourTokenInM": 14.342792746644804,
-            "weeklyTokenInM": 35.85698186661201,
-            "monthlyTokenInM": 71.71396373322402,
-            "unitPriceCnyPerM": 1.8964228571428579
+            "fiveHourTokenInM": 8.195881569511316,
+            "weeklyTokenInM": 20.489703923778293,
+            "monthlyTokenInM": 40.97940784755659,
+            "unitPriceCnyPerM": 3.3187400000000014
           },
           "quota": {
-            "fiveHours": 7.0,
-            "weekly": 17.5,
-            "monthly": 35,
+            "fiveHours": 4.0,
+            "weekly": 10.0,
+            "monthly": 20,
             "unit": "$"
           },
           "pricing": {
@@ -7569,7 +7623,7 @@
             "cacheCnyPerM": 1.36,
             "outputCnyPerM": 136.0
           },
-          "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $7、每周 $17.5、每月 $35；是否共享及能否叠加以套餐说明为准；标准档；不用于训练，最多保留55天；不用于训练，数据最多保留55天。五小时/周分别为本模型月额度的20%/50%"
+          "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $4、每周 $10、每月 $20；是否共享及能否叠加以套餐说明为准；标准档；不用于训练，最多保留55天；不用于训练，数据最多保留55天。五小时/周分别为本模型月额度的20%/50%"
         },
         {
           "slug": "opencode-go-teams--minimax-m3-1-flash",
@@ -7841,6 +7895,66 @@
             "outputCnyPerM": 0.0
           },
           "note": "抵扣单价：输入 $0/M Token、缓存读取 $0/M Token、输出 $0/M Token；该模型适用额度：5小时 不限量、每周 未知、每月 不限量；是否共享及能否叠加以套餐说明为准；限时免费；提示词和回复不用于训练，但请求会留存并可能由服务商审查以检测滥用。结束日期未公布。 API模型ID为subq-savant-1.4-free；官方五小时和月限额为不限量，未单列周限额"
+        },
+        {
+          "slug": "opencode-go-teams--deepseek-v4-1-flash--gu--fast",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "谷",
+          "contextTier": null,
+          "serviceTier": "Fast",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 187.99466095162887,
+            "weeklyTokenInM": 469.98665237907215,
+            "monthlyTokenInM": 939.9733047581443,
+            "unitPriceCnyPerM": 0.14468496000000008
+          },
+          "quota": {
+            "fiveHours": 5.0,
+            "weekly": 12.5,
+            "monthly": 25,
+            "unit": "$"
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 0.3,
+            "cachePerM": 0.006,
+            "outputPerM": 1.2,
+            "inputCnyPerM": 2.04,
+            "cacheCnyPerM": 0.0408,
+            "outputCnyPerM": 8.16
+          },
+          "note": "抵扣单价：输入 $0.3/M Token、缓存读取 $0.006/M Token、输出 $1.20/M Token；该模型适用额度：5小时 $5、每周 $12.5、每月 $25；是否共享及能否叠加以套餐说明为准；高速档 deepseek-v4.1-flash-fast，按同一时段标准档的两倍费率抵扣。高峰为北京时间周一至周五 09:00–12:00、14:00–18:00；其余为空闲"
+        },
+        {
+          "slug": "opencode-go-teams--deepseek-v4-1-flash--feng--fast",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "峰",
+          "contextTier": null,
+          "serviceTier": "Fast",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 93.99733047581444,
+            "weeklyTokenInM": 234.99332618953608,
+            "monthlyTokenInM": 469.98665237907215,
+            "unitPriceCnyPerM": 0.28936992000000017
+          },
+          "quota": {
+            "fiveHours": 5.0,
+            "weekly": 12.5,
+            "monthly": 25,
+            "unit": "$"
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 0.6,
+            "cachePerM": 0.012,
+            "outputPerM": 2.4,
+            "inputCnyPerM": 4.08,
+            "cacheCnyPerM": 0.0816,
+            "outputCnyPerM": 16.32
+          },
+          "note": "抵扣单价：输入 $0.6/M Token、缓存读取 $0.012/M Token、输出 $2.40/M Token；该模型适用额度：5小时 $5、每周 $12.5、每月 $25；是否共享及能否叠加以套餐说明为准；高速档 deepseek-v4.1-flash-fast，按同一时段标准档的两倍费率抵扣。高峰为北京时间周一至周五 09:00–12:00、14:00–18:00；其余为空闲"
         }
       ]
     },
@@ -10232,7 +10346,7 @@
       "platformSlug": "google-ai",
       "name": "免费个人版",
       "billingMode": "subscription",
-      "action": "https://api.dreamfree.space/c/s/cpgoogleai",
+      "action": "https://api.dreamfree.space/c/s/cpyqgoogleai",
       "rating": 4,
       "firstMonthPrice": 0,
       "monthlyPrice": 0,
@@ -10244,19 +10358,28 @@
         "支持应用、CLI、IDE 扩展与 Python SDK",
         "无需 Google AI 付费订阅"
       ],
-      "note": "• 免费个人版，无需付费订阅；需个人 Google 账号与受支持地区\n• 基础编程额度按周刷新，固定 Token 数未知，实际消耗受任务复杂度影响\n• 支持 Antigravity 应用、CLI、IDE 扩展与 Python SDK；模型权限与付费 Pro / Ultra 不同\n• 自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）\n• Gemini 4 Argon与Gemini 3.8 Flash目前仅Enterprise可用，不包含在个人套餐中。",
+      "note": "• 免费个人版，无需付费订阅；需个人 Google 账号与受支持地区\n• Helium 与 Hydrogen 共用周额度，按实测估算约为 Pro 同模型周额度的 1/48，实际用量随缓存命中率和输出占比变化\n• 支持 Antigravity 应用、CLI、IDE 扩展与 Python SDK；模型权限与付费 Pro / Ultra 不同\n• 自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）\n• Gemini 4 Argon与Gemini 3.8 Flash目前仅Enterprise可用，不包含在个人套餐中。",
       "featured": false,
+      "quota": {
+        "fiveHours": "unlimited",
+        "weekly": 2.5,
+        "monthly": 10.0,
+        "unit": "$"
+      },
       "planStatus": "open",
       "planModels": [
         {
-          "slug": "google-ai-free--gemini-4-hydrogen",
-          "modelSlug": "gemini-4-hydrogen",
+          "slug": "google-ai-free--gemini-helium",
+          "modelSlug": "gemini-helium",
           "timeTier": null,
           "contextTier": null,
           "serviceTier": null,
-          "method": "unknown",
+          "method": "calculated",
           "usage": {
-            "monthlyTokenInM": "unknown"
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": 13.659802615852197,
+            "monthlyTokenInM": 54.63921046340879,
+            "unitPriceCnyPerM": 0.0
           },
           "pricing": {
             "currency": "$",
@@ -10267,46 +10390,31 @@
             "cacheCnyPerM": 0.51,
             "outputCnyPerM": 51.0
           },
-          "note": "API等值仅作Token额度换算，不代表可用API余额或当前API报价；Antigravity 基础编程额度，按周刷新；固定 Token 数未知"
+          "note": "抵扣单价：输入 $1.50/M Token、缓存读取 $0.075/M Token、输出 $7.50/M Token；套餐共享额度：5小时 不限量、每周 $2.5、每月 $10；仅有周上限，五小时内也受剩余周额度限制。按输入缓存命中率 95%、输出占比 0.5% 估算，月参考量按四周计算。美元等值只用于换算 Token 用量；API 等值用于 Antigravity 订阅 Token 额度换算；Antigravity 免费个人版默认使用 Helium。按 High 档实测估算，与 Hydrogen 共用周额度"
         },
         {
-          "slug": "google-ai-free--gpt-oss-120b",
-          "modelSlug": "gpt-oss-120b",
+          "slug": "google-ai-free--gemini-4-hydrogen",
+          "modelSlug": "gemini-4-hydrogen",
           "timeTier": null,
           "contextTier": null,
           "serviceTier": null,
-          "method": "unknown",
+          "method": "calculated",
           "usage": {
-            "monthlyTokenInM": "unknown"
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": 13.659802615852197,
+            "monthlyTokenInM": 54.63921046340879,
+            "unitPriceCnyPerM": 0.0
           },
-          "pricing": null,
-          "note": "仅Antigravity提供，计划于2026年11月30日移除；官方未公布具体时刻与时区。固定Token额度未知"
-        },
-        {
-          "slug": "google-ai-free--claude-sonnet-4-6",
-          "modelSlug": "claude-sonnet-4-6",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "unknown",
-          "usage": {
-            "monthlyTokenInM": "unknown"
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 1.5,
+            "cachePerM": 0.075,
+            "outputPerM": 7.5,
+            "inputCnyPerM": 10.2,
+            "cacheCnyPerM": 0.51,
+            "outputCnyPerM": 51.0
           },
-          "pricing": null,
-          "note": "仅Antigravity提供，计划于2026年11月30日移除；官方未公布具体时刻与时区。固定Token额度未知"
-        },
-        {
-          "slug": "google-ai-free--claude-opus-4-6",
-          "modelSlug": "claude-opus-4-6",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "unknown",
-          "usage": {
-            "monthlyTokenInM": "unknown"
-          },
-          "pricing": null,
-          "note": "仅Antigravity提供，计划于2026年11月30日移除；官方未公布具体时刻与时区。固定Token额度未知"
+          "note": "抵扣单价：输入 $1.50/M Token、缓存读取 $0.075/M Token、输出 $7.50/M Token；套餐共享额度：5小时 不限量、每周 $2.5、每月 $10；仅有周上限，五小时内也受剩余周额度限制。按输入缓存命中率 95%、输出占比 0.5% 估算，月参考量按四周计算。美元等值只用于换算 Token 用量；API等值仅作Token额度换算，不代表可用API余额或当前API报价；Antigravity 按 Hydrogen Low 档实测估算，与 Helium 共用周额度"
         }
       ]
     },
@@ -10316,7 +10424,7 @@
       "name": "Pro",
       "billingMode": "subscription",
       "featured": true,
-      "action": "https://api.dreamfree.space/c/s/cpgoogleai",
+      "action": "https://api.dreamfree.space/c/s/cpyqgoogleai",
       "rating": 5,
       "firstMonthPrice": 19.99,
       "monthlyPrice": 19.99,
@@ -10328,7 +10436,7 @@
         "5 TB 云存储",
         "Antigravity 五小时与每周编程额度"
       ],
-      "note": "• 美国区美元价格；需个人 Google 账号及受支持地区，付款方式以当地结算页为准\n• Gemini 与 Antigravity 分别设置额度限制，编程参考额度为实测与推算的参考值；订阅不等于通用 Gemini API 余额\n• Antigravity 支持应用、CLI、IDE 扩展与 SDK；五小时额度刷新仍受每周上限约束\n• Antigravity 中 Claude 5.5 需非试用订阅；Neon、Carbon、Argon 需付费订阅或符合条件的高端设备试用\n• Antigravity 超额后可另购 AI credits 继续使用，额外费用不包含在订阅价格中\n• 自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）\n• Gemini 4 Argon与Gemini 3.8 Flash目前仅Enterprise可用，不包含在个人套餐中。",
+      "note": "• 美国区美元价格；需个人 Google 账号及受支持地区，付款方式以当地结算页为准\n• Gemini 与 Antigravity 分别设置额度限制，编程参考额度为实测与推算的参考值；订阅不等于通用 Gemini API 余额\n• Antigravity 支持应用、CLI、IDE 扩展与 SDK；五小时额度刷新仍受每周上限约束\n• Antigravity 中 Claude 5.5 需非试用订阅；Neon、Carbon 需付费订阅或符合条件的高端设备试用\n• Antigravity 超额后可另购 AI credits 继续使用，额外费用不包含在订阅价格中\n• 自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）\n• Gemini 4 Argon与Gemini 3.8 Flash目前仅Enterprise可用，不包含在个人套餐中。",
       "quota": {
         "fiveHours": 30,
         "weekly": 120,
@@ -10390,6 +10498,30 @@
             "outputCnyPerM": 136.0
           },
           "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $10、每周 $40、每月 $160；是否共享及能否叠加以套餐说明为准；仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API等值仅作Token额度换算，不代表可用API余额或当前API报价；Antigravity；需付费订阅或符合条件的高端设备试用。 相同Token配比下参考扣减约为Neon的4倍、Hydrogen的8倍；按Pro短区间实测估算，余额可能延迟或回退"
+        },
+        {
+          "slug": "google-ai-pro--gemini-helium",
+          "modelSlug": "gemini-helium",
+          "timeTier": null,
+          "contextTier": null,
+          "serviceTier": null,
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 163.91763139022638,
+            "weeklyTokenInM": 655.6705255609055,
+            "monthlyTokenInM": 2622.682102243622,
+            "unitPriceCnyPerM": 0.05182938484375001
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 1.5,
+            "cachePerM": 0.075,
+            "outputPerM": 7.5,
+            "inputCnyPerM": 10.2,
+            "cacheCnyPerM": 0.51,
+            "outputCnyPerM": 51.0
+          },
+          "note": "抵扣单价：输入 $1.50/M Token、缓存读取 $0.075/M Token、输出 $7.50/M Token；套餐共享额度：5小时 $30、每周 $120、每月 $480；仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API 等值用于 Antigravity 订阅 Token 额度换算；Helium High 的 Pro 短区间实测参考"
         },
         {
           "slug": "google-ai-pro--gemini-4-hydrogen",
@@ -10474,45 +10606,6 @@
             "outputCnyPerM": 136.0
           },
           "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $2.5、每周 $5、每月 $20；是否共享及能否叠加以套餐说明为准；仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API价格仅作社区额度的等值换算，不代表可用API余额。未计额外缓存写入费用，实际可用额度可能更低；Antigravity Thinking；需非试用订阅，额度独立于 Gemini 模型池"
-        },
-        {
-          "slug": "google-ai-pro--gpt-oss-120b",
-          "modelSlug": "gpt-oss-120b",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "unknown",
-          "usage": {
-            "monthlyTokenInM": "unknown"
-          },
-          "pricing": null,
-          "note": "仅Antigravity提供，计划于2026年11月30日移除；官方未公布具体时刻与时区。固定Token额度未知"
-        },
-        {
-          "slug": "google-ai-pro--claude-sonnet-4-6",
-          "modelSlug": "claude-sonnet-4-6",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "unknown",
-          "usage": {
-            "monthlyTokenInM": "unknown"
-          },
-          "pricing": null,
-          "note": "仅Antigravity提供，计划于2026年11月30日移除；官方未公布具体时刻与时区。固定Token额度未知"
-        },
-        {
-          "slug": "google-ai-pro--claude-opus-4-6",
-          "modelSlug": "claude-opus-4-6",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "unknown",
-          "usage": {
-            "monthlyTokenInM": "unknown"
-          },
-          "pricing": null,
-          "note": "仅Antigravity提供，计划于2026年11月30日移除；官方未公布具体时刻与时区。固定Token额度未知"
         }
       ]
     },
@@ -10522,7 +10615,7 @@
       "name": "Ultra 5×",
       "billingMode": "subscription",
       "featured": true,
-      "action": "https://api.dreamfree.space/c/s/cpgoogleai",
+      "action": "https://api.dreamfree.space/c/s/cpyqgoogleai",
       "rating": 4,
       "firstMonthPrice": 99.99,
       "monthlyPrice": 99.99,
@@ -10596,6 +10689,30 @@
             "outputCnyPerM": 136.0
           },
           "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $50、每周 $200、每月 $800；是否共享及能否叠加以套餐说明为准；仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API等值仅作Token额度换算，不代表可用API余额或当前API报价；Gemini 网页端与 Antigravity。 参考额度按Pro对应模型的5倍估算。 相同Token配比下参考扣减约为Neon的4倍、Hydrogen的8倍；由Pro短区间实测及套餐倍率推算，Ultra未直接实测，余额可能延迟或回退"
+        },
+        {
+          "slug": "google-ai-ultra-5x--gemini-helium",
+          "modelSlug": "gemini-helium",
+          "timeTier": null,
+          "contextTier": null,
+          "serviceTier": null,
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 819.5881569511319,
+            "weeklyTokenInM": 3278.3526278045274,
+            "monthlyTokenInM": 13113.41051121811,
+            "unitPriceCnyPerM": 0.05185012696875001
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 1.5,
+            "cachePerM": 0.075,
+            "outputPerM": 7.5,
+            "inputCnyPerM": 10.2,
+            "cacheCnyPerM": 0.51,
+            "outputCnyPerM": 51.0
+          },
+          "note": "抵扣单价：输入 $1.50/M Token、缓存读取 $0.075/M Token、输出 $7.50/M Token；套餐共享额度：5小时 $150、每周 $600、每月 $2,400；仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API 等值用于 Antigravity 订阅 Token 额度换算；Helium 参考量按 Pro 的 5 倍推算"
         },
         {
           "slug": "google-ai-ultra-5x--gemini-4-hydrogen",
@@ -10680,19 +10797,6 @@
             "outputCnyPerM": 136.0
           },
           "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $12.5、每周 $25、每月 $100；是否共享及能否叠加以套餐说明为准；仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API价格仅作社区额度的等值换算，不代表可用API余额。未计额外缓存写入费用，实际可用额度可能更低；Antigravity Thinking；额度独立于 Gemini 模型池"
-        },
-        {
-          "slug": "google-ai-ultra-5x--gpt-oss-120b",
-          "modelSlug": "gpt-oss-120b",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "unknown",
-          "usage": {
-            "monthlyTokenInM": "unknown"
-          },
-          "pricing": null,
-          "note": "仅Antigravity提供，计划于2026年11月30日移除；官方未公布具体时刻与时区。固定Token额度未知"
         }
       ]
     },
@@ -10702,7 +10806,7 @@
       "name": "Ultra 20×",
       "billingMode": "subscription",
       "featured": true,
-      "action": "https://api.dreamfree.space/c/s/cpgoogleai",
+      "action": "https://api.dreamfree.space/c/s/cpyqgoogleai",
       "rating": 5,
       "firstMonthPrice": 199.99,
       "monthlyPrice": 199.99,
@@ -10778,6 +10882,30 @@
           "note": "抵扣单价：输入 $4/M Token、缓存读取 $0.2/M Token、输出 $20/M Token；该模型适用额度：5小时 $200、每周 $800、每月 $3,200；是否共享及能否叠加以套餐说明为准；仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API等值仅作Token额度换算，不代表可用API余额或当前API报价；Gemini 网页端与 Antigravity。 参考额度按Ultra 5×对应模型的4倍估算。 相同Token配比下参考扣减约为Neon的4倍、Hydrogen的8倍；由Pro短区间实测及套餐倍率推算，Ultra未直接实测，余额可能延迟或回退"
         },
         {
+          "slug": "google-ai-ultra-20x--gemini-helium",
+          "modelSlug": "gemini-helium",
+          "timeTier": null,
+          "contextTier": null,
+          "serviceTier": null,
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": 3278.3526278045274,
+            "weeklyTokenInM": 13113.41051121811,
+            "monthlyTokenInM": 52453.64204487244,
+            "unitPriceCnyPerM": 0.025926359867187505
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 1.5,
+            "cachePerM": 0.075,
+            "outputPerM": 7.5,
+            "inputCnyPerM": 10.2,
+            "cacheCnyPerM": 0.51,
+            "outputCnyPerM": 51.0
+          },
+          "note": "抵扣单价：输入 $1.50/M Token、缓存读取 $0.075/M Token、输出 $7.50/M Token；套餐共享额度：5小时 $600、每周 $2,400、每月 $9,600；仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API 等值用于 Antigravity 订阅 Token 额度换算；Helium 参考量按 Pro 的 20 倍推算"
+        },
+        {
           "slug": "google-ai-ultra-20x--gemini-4-hydrogen",
           "modelSlug": "gemini-4-hydrogen",
           "timeTier": null,
@@ -10848,19 +10976,6 @@
             "outputCnyPerM": 136.0
           },
           "note": "仅估算Antigravity编程参考额度，不含Gemini网页额度；Gemini共享一池，Claude另池，同池模型额度不可叠加。按95%输入缓存命中、0.5%输出占比换算，月参考量为周×4；非官方保证，Claude未计额外缓存写入费用。自动审批消耗额度，CC Switch 当前不统计自动审核的用量，实际会偏少（[详见平台介绍](/platforms/google-ai/#approval-cache)）；API价格仅作社区额度的等值换算，不代表可用API余额。未计额外缓存写入费用，实际可用额度可能更低；Antigravity Thinking；额度独立于 Gemini 模型池。 参考额度约$21/5小时、$42/周，按Ultra 5×的1.68倍估算"
-        },
-        {
-          "slug": "google-ai-ultra-20x--gpt-oss-120b",
-          "modelSlug": "gpt-oss-120b",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "unknown",
-          "usage": {
-            "monthlyTokenInM": "unknown"
-          },
-          "pricing": null,
-          "note": "仅Antigravity提供，计划于2026年11月30日移除；官方未公布具体时刻与时区。固定Token额度未知"
         }
       ]
     },
@@ -10870,7 +10985,7 @@
       "platformSlug": "command-code",
       "name": "Go",
       "billingMode": "subscription",
-      "action": "https://api.dreamfree.space/c/s/cpcommandcode",
+      "action": "https://api.dreamfree.space/c/s/cpyqcommandcode",
       "rating": 5,
       "firstMonthPrice": 1,
       "monthlyPrice": 1,
@@ -13205,7 +13320,7 @@
       "name": "GOAT",
       "billingMode": "subscription",
       "featured": true,
-      "action": "https://api.dreamfree.space/c/s/cpcommandcode",
+      "action": "https://api.dreamfree.space/c/s/cpyqcommandcode",
       "rating": 5,
       "firstMonthPrice": 10,
       "monthlyPrice": 10,
@@ -16051,7 +16166,7 @@
       "platformSlug": "command-code",
       "name": "Pro",
       "billingMode": "subscription",
-      "action": "https://api.dreamfree.space/c/s/cpcommandcode",
+      "action": "https://api.dreamfree.space/c/s/cpyqcommandcode",
       "rating": 4,
       "firstMonthPrice": 20,
       "monthlyPrice": 20,
@@ -19596,7 +19711,7 @@
       "platformSlug": "command-code",
       "name": "Max 10×",
       "billingMode": "subscription",
-      "action": "https://api.dreamfree.space/c/s/cpcommandcode",
+      "action": "https://api.dreamfree.space/c/s/cpyqcommandcode",
       "rating": 4,
       "firstMonthPrice": 100,
       "monthlyPrice": 100,
@@ -23700,7 +23815,7 @@
       "platformSlug": "command-code",
       "name": "Max 20×",
       "billingMode": "subscription",
-      "action": "https://api.dreamfree.space/c/s/cpcommandcode",
+      "action": "https://api.dreamfree.space/c/s/cpyqcommandcode",
       "rating": 4,
       "firstMonthPrice": 200,
       "monthlyPrice": 200,
@@ -32500,7 +32615,7 @@
       "benefits": [
         "并发 Agent 1–2 个"
       ],
-      "note": "• 每订阅月 20,000 Credits，无周限额。\n• 当前 ¥39/月限时优惠，常规 ¥60/月，官方未公布活动起止日期。\n• Token 参考额度按 API 价格 ×100 Credits 估算，实际消耗可能不同。\n• 有效订阅可另购100元/个/月的用量包，每个20000 Credits，最多同时5个；先用套餐月额度，再用用量包。\n• 套餐月额度不结转。\n• 仅限本人在编程工具中交互使用；输入与输出可用于服务改进、模型优化，停止服务仅终止后续数据授权。\n• 新用户月付优惠 ¥19.5，季付 ¥110、年付 ¥420；限从未购买个人版的用户，优惠结束日期及续费优惠期限未公布，资格与订单金额以结算为准。",
+      "note": "• 每订阅月 20,000 Credits，无周限额。\n• 当前 ¥39/月限时优惠，常规 ¥60/月，官方未公布活动起止日期。\n• Token 参考额度按 API 价格 ×100 Credits 估算，实际消耗可能不同。\n• 有效订阅可另购100元/个/月的用量包，每个20000 Credits，最多同时5个；先用套餐月额度，再用用量包。\n• 套餐月额度不结转。\n• 仅限本人在编程工具中交互使用；输入与输出可用于服务改进、模型优化，停止服务仅终止后续数据授权。\n• 新用户月付限时价 ¥19.5（有效期至 2027 年 1 月 1 日 00:00:00 UTC+8），季付 ¥110、年付 ¥420；限同一用户全部关联账号均未购买过个人版，续费优惠期限未公布，资格与订单金额以结算为准。",
       "featured": false,
       "quota": {
         "fiveHours": "unlimited",
@@ -32988,7 +33103,7 @@
       "benefits": [
         "并发 Agent 2–3 个"
       ],
-      "note": "• 每订阅月 45,000 Credits，无周限额。\n• 当前 ¥79/月限时优惠，常规 ¥120/月，官方未公布活动起止日期。\n• Token 参考额度按 API 价格 ×100 Credits 估算，实际消耗可能不同。\n• 有效订阅可另购100元/个/月的用量包，每个20000 Credits，最多同时5个；先用套餐月额度，再用用量包。\n• 套餐月额度不结转。\n• 仅限本人在编程工具中交互使用；输入与输出可用于服务改进、模型优化，停止服务仅终止后续数据授权。\n• 新用户月付优惠 ¥39.5，季付 ¥220、年付 ¥860；限从未购买个人版的用户，优惠结束日期及续费优惠期限未公布，资格与订单金额以结算为准。",
+      "note": "• 每订阅月 45,000 Credits，无周限额。\n• 当前 ¥79/月限时优惠，常规 ¥120/月，官方未公布活动起止日期。\n• Token 参考额度按 API 价格 ×100 Credits 估算，实际消耗可能不同。\n• 有效订阅可另购100元/个/月的用量包，每个20000 Credits，最多同时5个；先用套餐月额度，再用用量包。\n• 套餐月额度不结转。\n• 仅限本人在编程工具中交互使用；输入与输出可用于服务改进、模型优化，停止服务仅终止后续数据授权。\n• 新用户月付限时价 ¥39.5（有效期至 2027 年 1 月 1 日 00:00:00 UTC+8），季付 ¥220、年付 ¥860；限同一用户全部关联账号均未购买过个人版，续费优惠期限未公布，资格与订单金额以结算为准。",
       "featured": false,
       "quota": {
         "fiveHours": "unlimited",
@@ -36538,7 +36653,7 @@
             "outputPerM": 160.0,
             "unit": "积分"
           },
-          "note": "抵扣单价：输入 40 积分/M Token、缓存读取 0.8 积分/M Token、输出 160 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由仍为 1017。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+          "note": "抵扣单价：输入 40 积分/M Token、缓存读取 0.8 积分/M Token、输出 160 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由的限时三折不适用于原厂直供。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
         },
         {
           "slug": "tencent-cloud-token-plan-lite--deepseek-v4-1-flash--direct-offpeak",
@@ -36560,7 +36675,29 @@
             "outputPerM": 80.0,
             "unit": "积分"
           },
-          "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由仍为 1017。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+          "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由的限时三折不适用于原厂直供。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+        },
+        {
+          "slug": "tencent-cloud-token-plan-lite--deepseek-v4-1-flash-1214--standard-offpeak",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "谷",
+          "contextTier": null,
+          "serviceTier": "标准路由",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": "unlimited",
+            "monthlyTokenInM": 1466.3583554227055,
+            "unitPriceCnyPerM": 0.02659650000000001
+          },
+          "pricing": {
+            "currency": null,
+            "inputPerM": 6.0,
+            "cachePerM": 0.12,
+            "outputPerM": 24.0,
+            "unit": "积分"
+          },
+          "note": "抵扣单价：输入 6 积分/M Token、缓存读取 0.12 积分/M Token、输出 24 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；DeepSeek V4.1 Flash 1214 标准路由三折至 12 月 31 日 12:00（北京时间），原厂直供不参与。高峰为北京时间工作日 09:00–12:00、14:00–18:00，其余为谷时"
         },
         {
           "slug": "tencent-cloud-token-plan-lite--deepseek-v4-1-flash--standard-offpeak",
@@ -36583,6 +36720,28 @@
             "unit": "积分"
           },
           "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；标准路由；高峰为工作日09:00–12:00、14:00–18:00，其余及周末为空闲（北京时间）"
+        },
+        {
+          "slug": "tencent-cloud-token-plan-lite--deepseek-v4-1-flash-1214--standard-peak",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "峰",
+          "contextTier": null,
+          "serviceTier": "标准路由",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": "unlimited",
+            "monthlyTokenInM": 733.1791777113527,
+            "unitPriceCnyPerM": 0.05319300000000002
+          },
+          "pricing": {
+            "currency": null,
+            "inputPerM": 12.0,
+            "cachePerM": 0.24,
+            "outputPerM": 48.0,
+            "unit": "积分"
+          },
+          "note": "抵扣单价：输入 12 积分/M Token、缓存读取 0.24 积分/M Token、输出 48 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；DeepSeek V4.1 Flash 1214 标准路由三折至 12 月 31 日 12:00（北京时间），原厂直供不参与。高峰为北京时间工作日 09:00–12:00、14:00–18:00，其余为谷时"
         },
         {
           "slug": "tencent-cloud-token-plan-lite--deepseek-v4-1-flash--standard-peak",
@@ -36671,28 +36830,6 @@
             "unit": "积分"
           },
           "note": "抵扣单价：输入 180 积分/M Token、缓存读取 6 积分/M Token、输出 540 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；标准路由；高峰为工作日09:00–12:00、14:00–18:00，其余及周末为空闲（北京时间）"
-        },
-        {
-          "slug": "tencent-cloud-token-plan-lite--minimax-m2-7",
-          "modelSlug": "minimax-m2-7",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unlimited",
-            "weeklyTokenInM": "unlimited",
-            "monthlyTokenInM": 35.001121830827906,
-            "unitPriceCnyPerM": 1.1142500000000002
-          },
-          "pricing": {
-            "currency": null,
-            "inputPerM": 22.285,
-            "cachePerM": 22.285,
-            "outputPerM": 22.285,
-            "unit": "积分"
-          },
-          "note": "抵扣单价：输入 22.29 积分/M Token、缓存读取 22.29 积分/M Token、输出 22.29 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 780 积分；官方公告计划于2026-11-17 23:59:59（北京时间）下线；当前文档仍列此模型，实际状态待确认"
         },
         {
           "slug": "tencent-cloud-token-plan-lite--minimax-m3--ctx-512k",
@@ -37114,7 +37251,7 @@
             "outputPerM": 160.0,
             "unit": "积分"
           },
-          "note": "抵扣单价：输入 40 积分/M Token、缓存读取 0.8 积分/M Token、输出 160 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由仍为 1017。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+          "note": "抵扣单价：输入 40 积分/M Token、缓存读取 0.8 积分/M Token、输出 160 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由的限时三折不适用于原厂直供。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
         },
         {
           "slug": "tencent-cloud-token-plan-standard--deepseek-v4-1-flash--direct-offpeak",
@@ -37136,7 +37273,29 @@
             "outputPerM": 80.0,
             "unit": "积分"
           },
-          "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由仍为 1017。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+          "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由的限时三折不适用于原厂直供。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+        },
+        {
+          "slug": "tencent-cloud-token-plan-standard--deepseek-v4-1-flash-1214--standard-offpeak",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "谷",
+          "contextTier": null,
+          "serviceTier": "标准路由",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": "unlimited",
+            "monthlyTokenInM": 3722.2942868422524,
+            "unitPriceCnyPerM": 0.02659650000000001
+          },
+          "pricing": {
+            "currency": null,
+            "inputPerM": 6.0,
+            "cachePerM": 0.12,
+            "outputPerM": 24.0,
+            "unit": "积分"
+          },
+          "note": "抵扣单价：输入 6 积分/M Token、缓存读取 0.12 积分/M Token、输出 24 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；DeepSeek V4.1 Flash 1214 标准路由三折至 12 月 31 日 12:00（北京时间），原厂直供不参与。高峰为北京时间工作日 09:00–12:00、14:00–18:00，其余为谷时"
         },
         {
           "slug": "tencent-cloud-token-plan-standard--deepseek-v4-1-flash--standard-offpeak",
@@ -37159,6 +37318,28 @@
             "unit": "积分"
           },
           "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；标准路由；高峰为工作日09:00–12:00、14:00–18:00，其余及周末为空闲（北京时间）"
+        },
+        {
+          "slug": "tencent-cloud-token-plan-standard--deepseek-v4-1-flash-1214--standard-peak",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "峰",
+          "contextTier": null,
+          "serviceTier": "标准路由",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": "unlimited",
+            "monthlyTokenInM": 1861.1471434211262,
+            "unitPriceCnyPerM": 0.05319300000000002
+          },
+          "pricing": {
+            "currency": null,
+            "inputPerM": 12.0,
+            "cachePerM": 0.24,
+            "outputPerM": 48.0,
+            "unit": "积分"
+          },
+          "note": "抵扣单价：输入 12 积分/M Token、缓存读取 0.24 积分/M Token、输出 48 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；DeepSeek V4.1 Flash 1214 标准路由三折至 12 月 31 日 12:00（北京时间），原厂直供不参与。高峰为北京时间工作日 09:00–12:00、14:00–18:00，其余为谷时"
         },
         {
           "slug": "tencent-cloud-token-plan-standard--deepseek-v4-1-flash--standard-peak",
@@ -37247,28 +37428,6 @@
             "unit": "积分"
           },
           "note": "抵扣单价：输入 180 积分/M Token、缓存读取 6 积分/M Token、输出 540 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；标准路由；高峰为工作日09:00–12:00、14:00–18:00，其余及周末为空闲（北京时间）"
-        },
-        {
-          "slug": "tencent-cloud-token-plan-standard--minimax-m2-7",
-          "modelSlug": "minimax-m2-7",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unlimited",
-            "weeklyTokenInM": "unlimited",
-            "monthlyTokenInM": 100.0,
-            "unitPriceCnyPerM": 0.99
-          },
-          "pricing": {
-            "currency": null,
-            "inputPerM": 19.8,
-            "cachePerM": 19.8,
-            "outputPerM": 19.8,
-            "unit": "积分"
-          },
-          "note": "抵扣单价：输入 19.80 积分/M Token、缓存读取 19.80 积分/M Token、输出 19.80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 1,980 积分；官方公告计划于2026-11-17 23:59:59（北京时间）下线；当前文档仍列此模型，实际状态待确认"
         },
         {
           "slug": "tencent-cloud-token-plan-standard--minimax-m3--ctx-512k",
@@ -37690,7 +37849,7 @@
             "outputPerM": 160.0,
             "unit": "积分"
           },
-          "note": "抵扣单价：输入 40 积分/M Token、缓存读取 0.8 积分/M Token、输出 160 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由仍为 1017。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+          "note": "抵扣单价：输入 40 积分/M Token、缓存读取 0.8 积分/M Token、输出 160 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由的限时三折不适用于原厂直供。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
         },
         {
           "slug": "tencent-cloud-token-plan-pro--deepseek-v4-1-flash--direct-offpeak",
@@ -37712,7 +37871,29 @@
             "outputPerM": 80.0,
             "unit": "积分"
           },
-          "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由仍为 1017。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+          "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由的限时三折不适用于原厂直供。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+        },
+        {
+          "slug": "tencent-cloud-token-plan-pro--deepseek-v4-1-flash-1214--standard-offpeak",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "谷",
+          "contextTier": null,
+          "serviceTier": "标准路由",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": "unlimited",
+            "monthlyTokenInM": 11242.080724907408,
+            "unitPriceCnyPerM": 0.026596500000000012
+          },
+          "pricing": {
+            "currency": null,
+            "inputPerM": 6.0,
+            "cachePerM": 0.12,
+            "outputPerM": 24.0,
+            "unit": "积分"
+          },
+          "note": "抵扣单价：输入 6 积分/M Token、缓存读取 0.12 积分/M Token、输出 24 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；DeepSeek V4.1 Flash 1214 标准路由三折至 12 月 31 日 12:00（北京时间），原厂直供不参与。高峰为北京时间工作日 09:00–12:00、14:00–18:00，其余为谷时"
         },
         {
           "slug": "tencent-cloud-token-plan-pro--deepseek-v4-1-flash--standard-offpeak",
@@ -37735,6 +37916,28 @@
             "unit": "积分"
           },
           "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；标准路由；高峰为工作日09:00–12:00、14:00–18:00，其余及周末为空闲（北京时间）"
+        },
+        {
+          "slug": "tencent-cloud-token-plan-pro--deepseek-v4-1-flash-1214--standard-peak",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "峰",
+          "contextTier": null,
+          "serviceTier": "标准路由",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": "unlimited",
+            "monthlyTokenInM": 5621.040362453704,
+            "unitPriceCnyPerM": 0.053193000000000025
+          },
+          "pricing": {
+            "currency": null,
+            "inputPerM": 12.0,
+            "cachePerM": 0.24,
+            "outputPerM": 48.0,
+            "unit": "积分"
+          },
+          "note": "抵扣单价：输入 12 积分/M Token、缓存读取 0.24 积分/M Token、输出 48 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；DeepSeek V4.1 Flash 1214 标准路由三折至 12 月 31 日 12:00（北京时间），原厂直供不参与。高峰为北京时间工作日 09:00–12:00、14:00–18:00，其余为谷时"
         },
         {
           "slug": "tencent-cloud-token-plan-pro--deepseek-v4-1-flash--standard-peak",
@@ -37823,28 +38026,6 @@
             "unit": "积分"
           },
           "note": "抵扣单价：输入 180 积分/M Token、缓存读取 6 积分/M Token、输出 540 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；标准路由；高峰为工作日09:00–12:00、14:00–18:00，其余及周末为空闲（北京时间）"
-        },
-        {
-          "slug": "tencent-cloud-token-plan-pro--minimax-m2-7",
-          "modelSlug": "minimax-m2-7",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unlimited",
-            "weeklyTokenInM": "unlimited",
-            "monthlyTokenInM": 320.008562101996,
-            "unitPriceCnyPerM": 0.9343500000000001
-          },
-          "pricing": {
-            "currency": null,
-            "inputPerM": 18.687,
-            "cachePerM": 18.687,
-            "outputPerM": 18.687,
-            "unit": "积分"
-          },
-          "note": "抵扣单价：输入 18.69 积分/M Token、缓存读取 18.69 积分/M Token、输出 18.69 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 5,980 积分；官方公告计划于2026-11-17 23:59:59（北京时间）下线；当前文档仍列此模型，实际状态待确认"
         },
         {
           "slug": "tencent-cloud-token-plan-pro--minimax-m3--ctx-512k",
@@ -38266,7 +38447,7 @@
             "outputPerM": 160.0,
             "unit": "积分"
           },
-          "note": "抵扣单价：输入 40 积分/M Token、缓存读取 0.8 积分/M Token、输出 160 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由仍为 1017。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+          "note": "抵扣单价：输入 40 积分/M Token、缓存读取 0.8 积分/M Token、输出 160 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由的限时三折不适用于原厂直供。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
         },
         {
           "slug": "tencent-cloud-token-plan-max--deepseek-v4-1-flash--direct-offpeak",
@@ -38288,7 +38469,29 @@
             "outputPerM": 80.0,
             "unit": "积分"
           },
-          "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由仍为 1017。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+          "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；原厂直供 deepseek/deepseek-flash 对应 1214；标准路由的限时三折不适用于原厂直供。峰谷具体时段以平台为准。 Search 与 Fetch 是否另外扣积分，以腾讯云账单为准"
+        },
+        {
+          "slug": "tencent-cloud-token-plan-max--deepseek-v4-1-flash-1214--standard-offpeak",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "谷",
+          "contextTier": null,
+          "serviceTier": "标准路由",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": "unlimited",
+            "monthlyTokenInM": 22521.76038200514,
+            "unitPriceCnyPerM": 0.026596500000000012
+          },
+          "pricing": {
+            "currency": null,
+            "inputPerM": 6.0,
+            "cachePerM": 0.12,
+            "outputPerM": 24.0,
+            "unit": "积分"
+          },
+          "note": "抵扣单价：输入 6 积分/M Token、缓存读取 0.12 积分/M Token、输出 24 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；DeepSeek V4.1 Flash 1214 标准路由三折至 12 月 31 日 12:00（北京时间），原厂直供不参与。高峰为北京时间工作日 09:00–12:00、14:00–18:00，其余为谷时"
         },
         {
           "slug": "tencent-cloud-token-plan-max--deepseek-v4-1-flash--standard-offpeak",
@@ -38311,6 +38514,28 @@
             "unit": "积分"
           },
           "note": "抵扣单价：输入 20 积分/M Token、缓存读取 0.4 积分/M Token、输出 80 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；标准路由；高峰为工作日09:00–12:00、14:00–18:00，其余及周末为空闲（北京时间）"
+        },
+        {
+          "slug": "tencent-cloud-token-plan-max--deepseek-v4-1-flash-1214--standard-peak",
+          "modelSlug": "deepseek-v4-1-flash-1214",
+          "timeTier": "峰",
+          "contextTier": null,
+          "serviceTier": "标准路由",
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unlimited",
+            "weeklyTokenInM": "unlimited",
+            "monthlyTokenInM": 11260.88019100257,
+            "unitPriceCnyPerM": 0.053193000000000025
+          },
+          "pricing": {
+            "currency": null,
+            "inputPerM": 12.0,
+            "cachePerM": 0.24,
+            "outputPerM": 48.0,
+            "unit": "积分"
+          },
+          "note": "抵扣单价：输入 12 积分/M Token、缓存读取 0.24 积分/M Token、输出 48 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；DeepSeek V4.1 Flash 1214 标准路由三折至 12 月 31 日 12:00（北京时间），原厂直供不参与。高峰为北京时间工作日 09:00–12:00、14:00–18:00，其余为谷时"
         },
         {
           "slug": "tencent-cloud-token-plan-max--deepseek-v4-1-flash--standard-peak",
@@ -38399,28 +38624,6 @@
             "unit": "积分"
           },
           "note": "抵扣单价：输入 180 积分/M Token、缓存读取 6 积分/M Token、输出 540 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；标准路由；高峰为工作日09:00–12:00、14:00–18:00，其余及周末为空闲（北京时间）"
-        },
-        {
-          "slug": "tencent-cloud-token-plan-max--minimax-m2-7",
-          "modelSlug": "minimax-m2-7",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unlimited",
-            "weeklyTokenInM": "unlimited",
-            "monthlyTokenInM": 650.0271296798699,
-            "unitPriceCnyPerM": 0.9214999999999999
-          },
-          "pricing": {
-            "currency": null,
-            "inputPerM": 18.43,
-            "cachePerM": 18.43,
-            "outputPerM": 18.43,
-            "unit": "积分"
-          },
-          "note": "抵扣单价：输入 18.43 积分/M Token、缓存读取 18.43 积分/M Token、输出 18.43 积分/M Token；套餐共享额度：5小时 不限量、每周 不限量、每月 11,980 积分；官方公告计划于2026-11-17 23:59:59（北京时间）下线；当前文档仍列此模型，实际状态待确认"
         },
         {
           "slug": "tencent-cloud-token-plan-max--minimax-m3--ctx-512k",
@@ -44738,7 +44941,8 @@
         "可手选模型",
         "代码补全无限"
       ],
-      "note": "• 新版套餐；美国地区Seed/MiniMax/GLM不可用；Lite仅在官方指定12个国家开放，包含中国港澳的付费地区不等于Lite可购。\n• 缓存写入另计，Token估算不含该费用。\n• 老用户连续月付保价；老用户年订阅5折资格以官方规则为准，起止日期、具体时刻和时区未公布。\n• 美国与非美国地区模型名单不同；Grok4.6/4.7、Gemini2.5及Kimi-K2-0905仅美国地区内置表列出。",
+      "note": "• 新版套餐；美国地区Seed/MiniMax/GLM不可用；Lite仅在官方指定12个国家开放，包含中国港澳的付费地区不等于Lite可购。\n• 缓存写入另计，Token估算不含该费用。\n• 老用户连续月付保价；老用户年订阅5折资格以官方规则为准，起止日期、具体时刻和时区未公布。\n• 美国与非美国地区模型名单不同；Grok4.6/4.7、Gemini2.5及Kimi-K2-0905仅美国地区内置表列出。\n• 当前官网默认定价页仅展示 Free、Pro、Pro+、Ultra，未列 Lite；新购资格以所在地区结算页为准。",
+      "planStatus": "restricted",
       "featured": false,
       "quota": {
         "fiveHours": "unknown",
@@ -44746,7 +44950,6 @@
         "monthly": 8,
         "unit": "$"
       },
-      "planStatus": "open",
       "planModels": [
         {
           "slug": "trae-intl-lite-2026--doubao-seed-2-1-turbo",
@@ -56903,7 +57106,7 @@
         "500当前Flex AI Credits/月",
         "代码补全无限"
       ],
-      "note": "• 当前AI Credits制，1 Credit=$0.01；Flex可能变化；短窗口未知。\n• 部分现有年付用户仍适用旧请求制。\n• AI Credits 于每自然月 1 日 00:00 UTC 重置，不结转；合资格 Auto 选择享模型费用九折。\n• 通过 iOS 或 Android 订阅后，不能在应用商店加购 AI Credits。GitHub 账号若绑定了支付方式，超额用量可能按预算设置另行扣费。",
+      "note": "• 当前AI Credits制，1 Credit=$0.01；Flex可能变化；短窗口未知。\n• 部分现有年付用户仍适用旧请求制。\n• AI Credits 于每自然月 1 日 00:00 UTC 重置，不结转；合资格 Auto 选择享模型费用九折。\n• 通过 iOS 或 Android 订阅后，不能在应用商店加购 AI Credits。GitHub 账号若绑定了支付方式，超额用量可能按预算设置另行扣费。\n• Claude Haiku 4.5 仅个人年付 Pro 和 Pro+ 用户仍可使用，月付不支持。",
       "featured": false,
       "quota": {
         "fiveHours": "unknown",
@@ -57042,32 +57245,6 @@
           "note": "抵扣单价：输入 $0.2/M Token、缓存写入 $0.25/M Token、缓存读取 $0.02/M Token、输出 $0.75/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $15；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$10和当前Flex$5月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
-          "slug": "github-token-plan-pro--claude-haiku-4-5",
-          "modelSlug": "claude-haiku-4-5",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 82.54798101396436,
-            "unitPriceCnyPerM": 0.8237633333333334
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 1.0,
-            "cacheWritePerM": 1.25,
-            "cachePerM": 0.1,
-            "outputPerM": 5.0,
-            "inputCnyPerM": 6.8,
-            "cacheWriteCnyPerM": 8.5,
-            "cacheCnyPerM": 0.68,
-            "outputCnyPerM": 34.0
-          },
-          "note": "抵扣单价：输入 $1/M Token、缓存写入 $1.25/M Token、缓存读取 $0.1/M Token、输出 $5/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $15；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$10和当前Flex$5月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
           "slug": "github-token-plan-pro--claude-haiku-5-5--ctx-100k",
           "modelSlug": "claude-haiku-5-5",
           "timeTier": null,
@@ -57172,30 +57349,6 @@
           "note": "抵扣单价：输入 $2/M Token、缓存写入 $2.50/M Token、缓存读取 $0.1/M Token、输出 $10/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $15；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$10和当前Flex$5月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
-          "slug": "github-token-plan-pro--gemini-3-8-flash",
-          "modelSlug": "gemini-3-8-flash",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 118.15093782306894,
-            "unitPriceCnyPerM": 0.5755350000000001
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 0.75,
-            "cachePerM": 0.075,
-            "outputPerM": 3.75,
-            "inputCnyPerM": 5.1,
-            "cacheCnyPerM": 0.51,
-            "outputCnyPerM": 25.5
-          },
-          "note": "抵扣单价：输入 $0.75/M Token、缓存读取 $0.075/M Token、输出 $3.75/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $15；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$10和当前Flex$5月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
           "slug": "github-token-plan-pro--mai-code-1-1-flash",
           "modelSlug": "mai-code-1-1-flash",
           "timeTier": null,
@@ -57246,54 +57399,6 @@
         {
           "slug": "github-token-plan-pro--grok-4-5--ctx-200k-long",
           "modelSlug": "grok-4-5",
-          "timeTier": null,
-          "contextTier": ">200K",
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 12.455885405854266,
-            "unitPriceCnyPerM": 5.459266666666666
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 4.0,
-            "cachePerM": 1.0,
-            "outputPerM": 12.0,
-            "inputCnyPerM": 27.2,
-            "cacheCnyPerM": 6.8,
-            "outputCnyPerM": 81.6
-          },
-          "note": "抵扣单价：输入 $4/M Token、缓存读取 $1/M Token、输出 $12/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $15；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$10和当前Flex$5月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
-          "slug": "github-token-plan-pro--grok-4-6--ctx-200k",
-          "modelSlug": "grok-4-6",
-          "timeTier": null,
-          "contextTier": "≤200K",
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 24.911770811708532,
-            "unitPriceCnyPerM": 2.729633333333333
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 2.0,
-            "cachePerM": 0.5,
-            "outputPerM": 6.0,
-            "inputCnyPerM": 13.6,
-            "cacheCnyPerM": 3.4,
-            "outputCnyPerM": 40.8
-          },
-          "note": "抵扣单价：输入 $2/M Token、缓存读取 $0.5/M Token、输出 $6/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $15；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$10和当前Flex$5月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
-          "slug": "github-token-plan-pro--grok-4-6--ctx-200k-long",
-          "modelSlug": "grok-4-6",
           "timeTier": null,
           "contextTier": ">200K",
           "serviceTier": null,
@@ -57386,6 +57491,30 @@
             "outputCnyPerM": 102.0
           },
           "note": "抵扣单价：输入 $3/M Token、缓存读取 $0.3/M Token、输出 $15/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $15；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$10和当前Flex$5月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
+        },
+        {
+          "slug": "github-token-plan-pro--kimi-k3-1-pro",
+          "modelSlug": "kimi-k3-1-pro",
+          "timeTier": null,
+          "contextTier": null,
+          "serviceTier": null,
+          "method": "calculated",
+          "usage": {
+            "fiveHourTokenInM": "unknown",
+            "weeklyTokenInM": "unknown",
+            "monthlyTokenInM": 44.306601683650854,
+            "unitPriceCnyPerM": 1.5347600000000001
+          },
+          "pricing": {
+            "currency": "$",
+            "inputPerM": 2.0,
+            "cachePerM": 0.2,
+            "outputPerM": 10.0,
+            "inputCnyPerM": 13.6,
+            "cacheCnyPerM": 1.36,
+            "outputCnyPerM": 68.0
+          },
+          "note": "抵扣单价：输入 $2/M Token、缓存读取 $0.2/M Token、输出 $10/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $15；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$10和当前Flex$5月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
           "slug": "github-token-plan-pro--gpt-6-1-terra--ctx-272k",
@@ -57530,7 +57659,7 @@
         "3100当前Flex AI Credits/月",
         "代码补全无限"
       ],
-      "note": "• 当前AI Credits制，1 Credit=$0.01；Flex可能变化；短窗口未知。\n• 部分现有年付用户仍适用旧请求制。\n• AI Credits 于每自然月 1 日 00:00 UTC 重置，不结转；合资格 Auto 选择享模型费用九折。\n• 通过 iOS 或 Android 订阅后，不能在应用商店加购 AI Credits。GitHub 账号若绑定了支付方式，超额用量可能按预算设置另行扣费。",
+      "note": "• 当前AI Credits制，1 Credit=$0.01；Flex可能变化；短窗口未知。\n• 部分现有年付用户仍适用旧请求制。\n• AI Credits 于每自然月 1 日 00:00 UTC 重置，不结转；合资格 Auto 选择享模型费用九折。\n• 通过 iOS 或 Android 订阅后，不能在应用商店加购 AI Credits。GitHub 账号若绑定了支付方式，超额用量可能按预算设置另行扣费。\n• Claude Haiku 4.5 仅个人年付 Pro 和 Pro+ 用户仍可使用，月付不支持。",
       "featured": false,
       "quota": {
         "fiveHours": "unknown",
@@ -57901,32 +58030,6 @@
           "note": "抵扣单价：输入 $4/M Token、缓存写入 $5/M Token、缓存读取 $0.2/M Token、输出 $15/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
-          "slug": "github-token-plan-pro-2--claude-haiku-4-5",
-          "modelSlug": "claude-haiku-4-5",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 385.2239113985003,
-            "unitPriceCnyPerM": 0.6884307857142858
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 1.0,
-            "cacheWritePerM": 1.25,
-            "cachePerM": 0.1,
-            "outputPerM": 5.0,
-            "inputCnyPerM": 6.8,
-            "cacheWriteCnyPerM": 8.5,
-            "cacheCnyPerM": 0.68,
-            "outputCnyPerM": 34.0
-          },
-          "note": "抵扣单价：输入 $1/M Token、缓存写入 $1.25/M Token、缓存读取 $0.1/M Token、输出 $5/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
           "slug": "github-token-plan-pro-2--claude-haiku-5-5--ctx-100k",
           "modelSlug": "claude-haiku-5-5",
           "timeTier": null,
@@ -58057,32 +58160,6 @@
           "note": "抵扣单价：输入 $2/M Token、缓存写入 $2.50/M Token、缓存读取 $0.1/M Token、输出 $10/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
-          "slug": "github-token-plan-pro-2--claude-fable-5",
-          "modelSlug": "claude-fable-5",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 38.52239113985003,
-            "unitPriceCnyPerM": 6.884307857142858
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 10.0,
-            "cacheWritePerM": 12.5,
-            "cachePerM": 1.0,
-            "outputPerM": 50.0,
-            "inputCnyPerM": 68.0,
-            "cacheWriteCnyPerM": 85.0,
-            "cacheCnyPerM": 6.8,
-            "outputCnyPerM": 340.0
-          },
-          "note": "抵扣单价：输入 $10/M Token、缓存写入 $12.50/M Token、缓存读取 $1/M Token、输出 $50/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
           "slug": "github-token-plan-pro-2--claude-fable-5-1",
           "modelSlug": "claude-fable-5-1",
           "timeTier": null,
@@ -58107,30 +58184,6 @@
             "outputCnyPerM": 340.0
           },
           "note": "抵扣单价：输入 $10/M Token、缓存写入 $12.50/M Token、缓存读取 $0.25/M Token、输出 $50/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
-          "slug": "github-token-plan-pro-2--gemini-3-8-flash",
-          "modelSlug": "gemini-3-8-flash",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 551.3710431743218,
-            "unitPriceCnyPerM": 0.4809828214285714
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 0.75,
-            "cachePerM": 0.075,
-            "outputPerM": 3.75,
-            "inputCnyPerM": 5.1,
-            "cacheCnyPerM": 0.51,
-            "outputCnyPerM": 25.5
-          },
-          "note": "抵扣单价：输入 $0.75/M Token、缓存读取 $0.075/M Token、输出 $3.75/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
           "slug": "github-token-plan-pro-2--mai-code-1-1-flash",
@@ -58183,54 +58236,6 @@
         {
           "slug": "github-token-plan-pro-2--grok-4-5--ctx-200k-long",
           "modelSlug": "grok-4-5",
-          "timeTier": null,
-          "contextTier": ">200K",
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 58.12746522731991,
-            "unitPriceCnyPerM": 4.562387142857143
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 4.0,
-            "cachePerM": 1.0,
-            "outputPerM": 12.0,
-            "inputCnyPerM": 27.2,
-            "cacheCnyPerM": 6.8,
-            "outputCnyPerM": 81.6
-          },
-          "note": "抵扣单价：输入 $4/M Token、缓存读取 $1/M Token、输出 $12/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
-          "slug": "github-token-plan-pro-2--grok-4-6--ctx-200k",
-          "modelSlug": "grok-4-6",
-          "timeTier": null,
-          "contextTier": "≤200K",
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 116.25493045463982,
-            "unitPriceCnyPerM": 2.2811935714285716
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 2.0,
-            "cachePerM": 0.5,
-            "outputPerM": 6.0,
-            "inputCnyPerM": 13.6,
-            "cacheCnyPerM": 3.4,
-            "outputCnyPerM": 40.8
-          },
-          "note": "抵扣单价：输入 $2/M Token、缓存读取 $0.5/M Token、输出 $6/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
-          "slug": "github-token-plan-pro-2--grok-4-6--ctx-200k-long",
-          "modelSlug": "grok-4-6",
           "timeTier": null,
           "contextTier": ">200K",
           "serviceTier": null,
@@ -58325,8 +58330,8 @@
           "note": "抵扣单价：输入 $3/M Token、缓存读取 $0.3/M Token、输出 $15/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
-          "slug": "github-token-plan-pro-2--gemini-4-argon",
-          "modelSlug": "gemini-4-argon",
+          "slug": "github-token-plan-pro-2--kimi-k3-1-pro",
+          "modelSlug": "kimi-k3-1-pro",
           "timeTier": null,
           "contextTier": null,
           "serviceTier": null,
@@ -58334,19 +58339,19 @@
           "usage": {
             "fiveHourTokenInM": "unknown",
             "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 286.8558549328961,
-            "unitPriceCnyPerM": 0.9245061428571434
+            "monthlyTokenInM": 206.76414119037065,
+            "unitPriceCnyPerM": 1.2826208571428575
           },
           "pricing": {
             "currency": "$",
             "inputPerM": 2.0,
-            "cachePerM": 0.1,
+            "cachePerM": 0.2,
             "outputPerM": 10.0,
             "inputCnyPerM": 13.6,
-            "cacheCnyPerM": 0.68,
+            "cacheCnyPerM": 1.36,
             "outputCnyPerM": 68.0
           },
-          "note": "抵扣单价：输入 $2/M Token、缓存读取 $0.1/M Token、输出 $10/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元报价转换为 AI Credits；默认上下文档"
+          "note": "抵扣单价：输入 $2/M Token、缓存读取 $0.2/M Token、输出 $10/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $70；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$39和当前Flex$31月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
           "slug": "github-token-plan-pro-2--gpt-6-1-terra--ctx-272k",
@@ -59092,32 +59097,6 @@
           "note": "抵扣单价：输入 $4/M Token、缓存写入 $5/M Token、缓存读取 $0.2/M Token、输出 $15/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
-          "slug": "github-token-plan-max--claude-haiku-4-5",
-          "modelSlug": "claude-haiku-4-5",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 1100.639746852858,
-            "unitPriceCnyPerM": 0.6178225
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 1.0,
-            "cacheWritePerM": 1.25,
-            "cachePerM": 0.1,
-            "outputPerM": 5.0,
-            "inputCnyPerM": 6.8,
-            "cacheWriteCnyPerM": 8.5,
-            "cacheCnyPerM": 0.68,
-            "outputCnyPerM": 34.0
-          },
-          "note": "抵扣单价：输入 $1/M Token、缓存写入 $1.25/M Token、缓存读取 $0.1/M Token、输出 $5/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
           "slug": "github-token-plan-max--claude-haiku-5-5--ctx-100k",
           "modelSlug": "claude-haiku-5-5",
           "timeTier": null,
@@ -59248,32 +59227,6 @@
           "note": "抵扣单价：输入 $2/M Token、缓存写入 $2.50/M Token、缓存读取 $0.1/M Token、输出 $10/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
-          "slug": "github-token-plan-max--claude-fable-5",
-          "modelSlug": "claude-fable-5",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 110.06397468528579,
-            "unitPriceCnyPerM": 6.178225000000002
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 10.0,
-            "cacheWritePerM": 12.5,
-            "cachePerM": 1.0,
-            "outputPerM": 50.0,
-            "inputCnyPerM": 68.0,
-            "cacheWriteCnyPerM": 85.0,
-            "cacheCnyPerM": 6.8,
-            "outputCnyPerM": 340.0
-          },
-          "note": "抵扣单价：输入 $10/M Token、缓存写入 $12.50/M Token、缓存读取 $1/M Token、输出 $50/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
           "slug": "github-token-plan-max--claude-fable-5-1",
           "modelSlug": "claude-fable-5-1",
           "timeTier": null,
@@ -59298,30 +59251,6 @@
             "outputCnyPerM": 340.0
           },
           "note": "抵扣单价：输入 $10/M Token、缓存写入 $12.50/M Token、缓存读取 $0.25/M Token、输出 $50/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元价计入 AI Credits；已计缓存写入费用；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
-          "slug": "github-token-plan-max--gemini-3-8-flash",
-          "modelSlug": "gemini-3-8-flash",
-          "timeTier": null,
-          "contextTier": null,
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 1575.3458376409194,
-            "unitPriceCnyPerM": 0.43165125000000004
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 0.75,
-            "cachePerM": 0.075,
-            "outputPerM": 3.75,
-            "inputCnyPerM": 5.1,
-            "cacheCnyPerM": 0.51,
-            "outputCnyPerM": 25.5
-          },
-          "note": "抵扣单价：输入 $0.75/M Token、缓存读取 $0.075/M Token、输出 $3.75/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
           "slug": "github-token-plan-max--mai-code-1-1-flash",
@@ -59374,54 +59303,6 @@
         {
           "slug": "github-token-plan-max--grok-4-5--ctx-200k-long",
           "modelSlug": "grok-4-5",
-          "timeTier": null,
-          "contextTier": ">200K",
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 166.0784720780569,
-            "unitPriceCnyPerM": 4.094449999999999
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 4.0,
-            "cachePerM": 1.0,
-            "outputPerM": 12.0,
-            "inputCnyPerM": 27.2,
-            "cacheCnyPerM": 6.8,
-            "outputCnyPerM": 81.6
-          },
-          "note": "抵扣单价：输入 $4/M Token、缓存读取 $1/M Token、输出 $12/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
-          "slug": "github-token-plan-max--grok-4-6--ctx-200k",
-          "modelSlug": "grok-4-6",
-          "timeTier": null,
-          "contextTier": "≤200K",
-          "serviceTier": null,
-          "method": "calculated",
-          "usage": {
-            "fiveHourTokenInM": "unknown",
-            "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 332.1569441561138,
-            "unitPriceCnyPerM": 2.0472249999999996
-          },
-          "pricing": {
-            "currency": "$",
-            "inputPerM": 2.0,
-            "cachePerM": 0.5,
-            "outputPerM": 6.0,
-            "inputCnyPerM": 13.6,
-            "cacheCnyPerM": 3.4,
-            "outputCnyPerM": 40.8
-          },
-          "note": "抵扣单价：输入 $2/M Token、缓存读取 $0.5/M Token、输出 $6/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
-        },
-        {
-          "slug": "github-token-plan-max--grok-4-6--ctx-200k-long",
-          "modelSlug": "grok-4-6",
           "timeTier": null,
           "contextTier": ">200K",
           "serviceTier": null,
@@ -59516,8 +59397,8 @@
           "note": "抵扣单价：输入 $3/M Token、缓存读取 $0.3/M Token、输出 $15/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
-          "slug": "github-token-plan-max--gemini-4-argon",
-          "modelSlug": "gemini-4-argon",
+          "slug": "github-token-plan-max--kimi-k3-1-pro",
+          "modelSlug": "kimi-k3-1-pro",
           "timeTier": null,
           "contextTier": null,
           "serviceTier": null,
@@ -59525,19 +59406,19 @@
           "usage": {
             "fiveHourTokenInM": "unknown",
             "weeklyTokenInM": "unknown",
-            "monthlyTokenInM": 819.5881569511317,
-            "unitPriceCnyPerM": 0.8296850000000003
+            "monthlyTokenInM": 590.7546891153447,
+            "unitPriceCnyPerM": 1.1510700000000003
           },
           "pricing": {
             "currency": "$",
             "inputPerM": 2.0,
-            "cachePerM": 0.1,
+            "cachePerM": 0.2,
             "outputPerM": 10.0,
             "inputCnyPerM": 13.6,
-            "cacheCnyPerM": 0.68,
+            "cacheCnyPerM": 1.36,
             "outputCnyPerM": 68.0
           },
-          "note": "抵扣单价：输入 $2/M Token、缓存读取 $0.1/M Token、输出 $10/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每百万 Token 美元报价转换为 AI Credits；默认上下文档"
+          "note": "抵扣单价：输入 $2/M Token、缓存读取 $0.2/M Token、输出 $10/M Token；套餐共享额度：5小时 未知、每周 未知、每月 $200；按95%输入缓存命中、0.5%输出占比估算；有独立写入价的型号按未命中输入全部写缓存计算；不单独收写入费的型号按普通输入价计算；未命中输入中的缓存写入比例 100%；每M Token美元价计入AI Credits；含基础$100和当前Flex$100月额度；Flex可能变化。月初UTC00重置，未公开短窗口量"
         },
         {
           "slug": "github-token-plan-max--gpt-6-1-terra--ctx-272k",
