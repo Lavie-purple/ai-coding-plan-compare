@@ -2,9 +2,9 @@
   "upstream_repo": "wmpeng/codingplan",
   "upstream_branch": "main",
   "upstream_date": "2026-12-19",
-  "upstream_commit_date": "2026-12-22",
+  "upstream_commit_date": "2026-12-24",
   "upstream_config_date": "2026-12-19",
-  "fetched_at": "2026-12-23T12:29:21+08:00",
+  "fetched_at": "2026-12-24T18:32:52+08:00",
   "last_result": "updated",
   "changed_files": [
     "plans.json",
@@ -13,30 +13,23 @@
   ],
   "files": {
     "plans.json": {
-      "sha256": "cd63a9b74532b90255f3b84b57213b0b7a7ab57a31304b5f966fd71cbf6d6b15",
-      "bytes": 3112701
+      "sha256": "62fb4562226db1098c0e81631723a85da23776cf2fec8e6c34a3424d366a69cc",
+      "bytes": 3159628
     },
     "models.json": {
-      "sha256": "64b5f255a276c17c97f6d8e2a83932912f9c7c2f9a05f66a30fe7a97975b49c7",
-      "bytes": 244024
+      "sha256": "db62e179169683ea3e81d97c3db3c716ea672386f38e21fe01f39d970622f619",
+      "bytes": 249879
     },
     "config.json": {
       "sha256": "da338cb8982f3e3e9f8e0f88f3cae43b73f7ba5ebd4322bc9260e64716ff8213",
       "bytes": 36141
     },
     "platforms.json": {
-      "sha256": "59c98b3b1340a1b169bf771b4dd11ca427d29dcf9f9b0735668deaeba589fdf5",
+      "sha256": "6776a784492b5525244c33943c41c4034ab7755d58882f9f174979d360fa7888",
       "bytes": 57279
     }
   },
   "runs": [
-    {
-      "date": "2026-09-22",
-      "result": "updated",
-      "at": "2026-09-22T17:46:59+08:00",
-      "upstream_date": "2026-09-22",
-      "changed": 5
-    },
     {
       "date": "2026-09-23",
       "result": "unchanged",
@@ -596,6 +589,13 @@
       "date": "2026-12-23",
       "result": "updated",
       "at": "2026-12-23T12:29:21+08:00",
+      "upstream_date": "2026-12-19",
+      "changed": 3
+    },
+    {
+      "date": "2026-12-24",
+      "result": "updated",
+      "at": "2026-12-24T18:32:52+08:00",
       "upstream_date": "2026-12-19",
       "changed": 3
     }
