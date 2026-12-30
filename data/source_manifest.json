@@ -4,7 +4,7 @@
   "upstream_date": "2026-12-19",
   "upstream_commit_date": "2026-12-29",
   "upstream_config_date": "2026-12-19",
-  "fetched_at": "2026-12-29T16:47:29+08:00",
+  "fetched_at": "2026-12-30T18:22:17+08:00",
   "last_result": "updated",
   "changed_files": [
     "plans.json",
@@ -13,29 +13,23 @@
   ],
   "files": {
     "plans.json": {
-      "sha256": "7224dd3e069ff55f29bad5acb6e4383b631c311c9ecb3b7e28365f1962def0ba",
-      "bytes": 3247812
+      "sha256": "c3bde8d5bebe9a77061fdbf5970aa87336f0eb67b2e44b5b693fc200f8e0d028",
+      "bytes": 3113361
     },
     "models.json": {
-      "sha256": "d48f28c8219dcc81c321c21f712acee17cbed6500291822c3e7c5538fc6f23ec",
-      "bytes": 252028
+      "sha256": "11274db2d4739ea83fd2ac8d312dcc6ed0852b28104032e5d1447675ea4545e1",
+      "bytes": 260440
     },
     "config.json": {
       "sha256": "da338cb8982f3e3e9f8e0f88f3cae43b73f7ba5ebd4322bc9260e64716ff8213",
       "bytes": 36141
     },
     "platforms.json": {
-      "sha256": "653b17cdfefdfdeba37545f8fcba368502c80e98c5bda0ebb8a74bc7c7b736f8",
-      "bytes": 59717
+      "sha256": "7b04af4f6a9decc39dd1fff6ae00c0d98b13afae781639b9aee6b9e9f6f8d55e",
+      "bytes": 60235
     }
   },
   "runs": [
-    {
-      "date": "2026-09-28",
-      "result": "unchanged",
-      "at": "2026-09-28T16:44:55+08:00",
-      "upstream_date": "2026-09-24"
-    },
     {
       "date": "2026-09-29",
       "result": "unchanged",
@@ -597,6 +591,13 @@
       "date": "2026-12-29",
       "result": "updated",
       "at": "2026-12-29T16:47:29+08:00",
+      "upstream_date": "2026-12-19",
+      "changed": 3
+    },
+    {
+      "date": "2026-12-30",
+      "result": "updated",
+      "at": "2026-12-30T18:22:17+08:00",
       "upstream_date": "2026-12-19",
       "changed": 3
     }
